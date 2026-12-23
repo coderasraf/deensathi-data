@@ -4,17 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deen Sathi · দ্বীন সাথী</title>
-<meta name="description" content="Deen Sathi: prayer times with an azan on time, the Quran with audio and meaning, hadith, duas, Qibla and a salah guide, in Bangla and English.">
+<meta name="description" content="দ্বীন সাথী: আজানসহ নামাজের সময়সূচি, বাংলা অর্থসহ কুরআন শরীফ, হাদিস, দোয়া ও যিকির, ছবিসহ নামাজ শিক্ষা, কিবলা কম্পাস, রমজান ও যাকাত। Deen Sathi for Android, in Bangla and English.">
+<meta name="theme-color" content="#060c1b">
 <link rel="icon" href="icon.png">
+<link rel="preload" as="image" href="shots/today-sun.webp" fetchpriority="high">
+<link rel="stylesheet" href="vendor/locomotive-scroll.css">
 <link rel="stylesheet" href="site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="vendor/locomotive-scroll.min.js" defer></script>
+<script src="site.js" defer></script>
 </head>
 <body>
 <header class="nav">
   <div class="container">
     <a class="brand" href="./"><img src="icon.png" alt=""><b lang="en">Deen Sathi</b><span>দ্বীন সাথী</span></a>
     <ul>
-      <li><a href="privacy.html" lang="en">Privacy policy</a></li>
+      <li><a href="#tour">ফিচার</a></li>
       <li><a href="privacy.html#bn">গোপনীয়তা নীতি</a></li>
+      <li><a href="privacy.html" lang="en">Privacy policy</a></li>
       <li><a href="mailto:coderashraf@gmail.com" lang="en">Contact</a></li>
     </ul>
   </div>
@@ -22,88 +29,117 @@
 
 <main>
 <section class="hero" aria-labelledby="hero-title">
-  <div class="wall" aria-hidden="true">
-    <div class="col"><img src="screens/quranhome.webp" alt=""><img src="screens/azkar.webp" alt=""><img src="screens/calendar.webp" alt=""></div>
-    <div class="col"><img src="screens/qibla.webp" alt=""><img src="screens/hadithhome.webp" alt=""><img src="screens/duas.webp" alt=""></div>
-    <div class="col"><img src="screens/today.webp" alt=""><img src="screens/prophets.webp" alt=""><img src="screens/tilawat.webp" alt=""></div>
-    <div class="col"><img src="screens/ramadan.webp" alt=""><img src="screens/salahlearn.webp" alt=""><img src="screens/quran.webp" alt=""></div>
-    <div class="col"><img src="screens/hadith.webp" alt=""><img src="screens/zakat.webp" alt=""><img src="screens/mosques.webp" alt=""></div>
-  </div>
-  <div class="container">
+  <div class="container hero-grid">
     <div class="hero-text">
       <h1 id="hero-title">সময়মতো আজান, অর্থসহ কুরআন</h1>
-      <p class="lead" lang="en">Prayer times with an azan on time, the Quran with audio and meaning, hadith, duas, Qibla and an illustrated salah guide, in Bangla and English.</p>
+      <p class="lead">নামাজের সময়সূচি, কুরআন শরীফ, হাদিস, দোয়া ও কিবলা, বাংলা ও ইংরেজিতে</p>
       <div class="actions">
         <!-- Shown once the app is live on Google Play: remove "hidden". -->
         <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.coderashraf.deensathi" lang="en" hidden>Get it on Google Play</a>
-        <a class="btn btn-primary" href="#adhan">কী কী আছে দেখুন</a>
+        <a class="btn btn-primary" href="#tour">সব ফিচার দেখুন</a>
         <a class="btn btn-quiet" href="privacy.html" lang="en">Privacy policy</a>
       </div>
     </div>
-    <figure class="hero-screen">
-      <img src="screens/today-makkah.webp" alt="Deen Sathi's Today screen: the next prayer, Asr, with a countdown over a picture of the Kaaba">
-    </figure>
-  </div>
-</section>
 
-<section class="feature" id="adhan" aria-labelledby="adhan-title">
-  <div class="container split">
-    <div class="feature-text">
-      <h2 id="adhan-title">ফোন ঘুমিয়ে থাকলেও ঠিক সময়ে আজান</h2>
-      <p class="lead">ফোন লক, ব্যাটারি সেভার বা সাইলেন্টে থাকলেও আজান বাজে। মক্কা, মদিনা, মিশারি আলাফাসি ও ফজরের আজান, প্রতি ওয়াক্তে পূর্ণ আজান, শুধু তাকবির বা ছোট টোন।</p>
-      <p class="note">আজান চেক আপনার ফোনের যে সেটিং আজান বন্ধ করে দিতে পারে, তা খুঁজে ঠিক করে দেয়।</p>
-    </div>
-    <div class="pair">
-      <img class="arch" src="screens/sound.webp" alt="আজান ও অ্যালার্ম: প্রতি ওয়াক্তের আজান চালু বা বন্ধ" loading="lazy">
-      <img class="arch back" src="screens/health.webp" alt="আজান চেক: নোটিফিকেশন, অ্যালার্ম, ব্যাটারি ও ভলিউম ঠিক আছে" loading="lazy">
-    </div>
-  </div>
-</section>
-
-<section class="feature quran" aria-labelledby="quran-title">
-  <div class="container split flip">
-    <div class="pair">
-      <img class="arch" src="screens/3-audiobook.webp" alt="কুরআন অডিও: পড়ার সাথে শব্দ হাইলাইট, তারপর বাংলা অর্থ" loading="lazy">
-      <img class="arch back" src="screens/quranhome.webp" alt="আল-কুরআন: সূরার তালিকা" loading="lazy">
-    </div>
-    <div class="feature-text">
-      <h2 id="quran-title">১১৪টি সূরা, অর্থ ও তিলাওয়াতসহ</h2>
-      <p class="lead">আরবি, বাংলা উচ্চারণ ও অনুবাদ, শব্দে শব্দে অর্থ ও তাফসির। ১২ জন ক্বারীর তিলাওয়াতে পড়ার সাথে প্রতিটি শব্দ হাইলাইট হয়, স্ক্রিন বন্ধ থাকলেও শোনা যায়।</p>
+    <div class="stage" data-stage data-on="today">
+      <div class="pos pos-c"><div class="par" style="--d:10">
+        <figure class="device hero-device" data-screens>
+          <img class="scr is-on" src="shots/today-sun.webp" alt="আজকের স্ক্রিন: সূর্যের পথ, পরবর্তী নামাজ আসর ও আজকের নামাজের হিসাব" data-screen="today" fetchpriority="high">
+          <img class="scr" src="shots/3-audiobook.webp" alt="কুরআন অডিও: পড়ার সাথে শব্দ হাইলাইট" data-screen="quran" loading="lazy">
+          <img class="scr" src="shots/hadithhome.webp" alt="হাদিসের কিতাবের তালিকা" data-screen="hadith" loading="lazy">
+          <img class="scr" src="shots/qibla.webp" alt="কিবলা কম্পাস" data-screen="qibla" loading="lazy">
+          <img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410">
+        </figure>
+      </div></div>
+      <div class="co co-now" aria-hidden="true"><div class="par" style="--d:26"><span class="co-tag">এখন</span><b>যোহর</b><span class="co-sub num">শুরু ১১:৫২</span></div></div>
+      <div class="co co-next" aria-hidden="true"><div class="par" style="--d:34"><span class="co-tag">পরবর্তী</span><b>আসর</b><span class="co-sub num"><span data-count="11876">৩:১৭:৫৬</span> বাকি</span></div></div>
+      <div class="switch" role="group" aria-label="ফোনের স্ক্রিন বদলান">
+        <button type="button" aria-pressed="true" data-show="today">আজ</button>
+        <button type="button" aria-pressed="false" data-show="quran">কুরআন</button>
+        <button type="button" aria-pressed="false" data-show="hadith">হাদিস</button>
+        <button type="button" aria-pressed="false" data-show="qibla">কিবলা</button>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="trio" aria-labelledby="trio-title">
+<section class="strip" aria-label="এক নজরে">
+  <dl class="container strip-list"><div><dt class="num">১১৪</dt><dd>সূরা, অর্থ ও তিলাওয়াতসহ</dd></div><div><dt class="num">৩৬,০০০+</dt><dd>হাদিস, বাংলা অর্থসহ</dd></div><div><dt class="num">১২</dt><dd>জন ক্বারীর তিলাওয়াত</dd></div><div><dt class="num">১৫</dt><dd>নামাজের সময়ের হিসাব পদ্ধতি</dd></div></dl>
+</section>
+
+<section class="feat" id="tour" aria-labelledby="feat-title">
+  <div class="container feat-grid" data-carousel style="--hue: var(--hue-gold)" role="region" aria-roledescription="carousel" aria-labelledby="feat-title">
+    <div class="feat-stage" data-stage3d>
+        <figure class="device cdev" data-i="0"><img class="scr" src="shots/sound.webp" alt="আজান ও অ্যালার্ম: প্রতি ওয়াক্তের আজান চালু বা বন্ধ"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure>
+        <figure class="device cdev" data-i="1"><img class="scr" src="shots/8-adhan-check.webp" alt="আজান চেক: যে সেটিং আজান বন্ধ করে দিতে পারে তার তালিকা"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure>
+        <figure class="device cdev" data-i="2"><img class="scr" src="shots/3-audiobook.webp" alt="কুরআন অডিও: পড়ার সাথে শব্দ হাইলাইট, তারপর বাংলা অর্থ"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure>
+        <figure class="device cdev" data-i="3"><img class="scr" src="shots/hadithhome.webp" alt="হাদিসের কিতাবের তালিকা" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure>
+        <figure class="device cdev" data-i="4"><img class="scr" src="shots/azkar.webp" alt="যিকির ও দোয়া: সকাল ও সন্ধ্যার যিকির" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure>
+        <figure class="device cdev" data-i="5"><img class="scr" src="shots/salahlearn.webp" alt="নামাজ শিক্ষা: নিয়তের ধাপ, ছবিসহ" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure>
+        <figure class="device cdev" data-i="6"><img class="scr" src="shots/ramadan.webp" alt="রমজান ও রোজা: রমজান আসতে কত দিন বাকি" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure>
+        <figure class="device cdev" data-i="7"><img class="scr" src="shots/qibla.webp" alt="কিবলা কম্পাস" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure>
+    </div>
+    <div class="feat-copy">
+      <h2 id="feat-title" class="rv" data-scroll>এক অ্যাপে পুরো দিনের ইবাদত</h2>
+      <ol class="feat-tabs" aria-label="ফিচার বেছে নিন"><li><button type="button" data-go="0" aria-current="true"><span>আজান</span><i class="bar" aria-hidden="true"></i></button></li><li><button type="button" data-go="1"><span>আজান চেক</span><i class="bar" aria-hidden="true"></i></button></li><li><button type="button" data-go="2"><span>কুরআন</span><i class="bar" aria-hidden="true"></i></button></li><li><button type="button" data-go="3"><span>হাদিস</span><i class="bar" aria-hidden="true"></i></button></li><li><button type="button" data-go="4"><span>দোয়া ও যিকির</span><i class="bar" aria-hidden="true"></i></button></li><li><button type="button" data-go="5"><span>নামাজ শিক্ষা</span><i class="bar" aria-hidden="true"></i></button></li><li><button type="button" data-go="6"><span>রমজান ও যাকাত</span><i class="bar" aria-hidden="true"></i></button></li><li><button type="button" data-go="7"><span>কিবলা</span><i class="bar" aria-hidden="true"></i></button></li></ol>
+      <div class="panels" aria-live="polite"><div class="panel-track">
+        <article class="panel" id="f-adhan" data-i="0" data-hue="gold" aria-roledescription="slide" aria-label="১ / ৮"><h3>ফোন ঘুমিয়ে থাকলেও ঠিক সময়ে আজান</h3><p class="lead">আপনার শহরের নামাজের সময়সূচি, সূর্যোদয় ও তাহাজ্জুদসহ। ফোন লক, ব্যাটারি সেভার বা সাইলেন্টে থাকলেও আজান বাজে।</p><ul class="points"><li>মক্কা, মদিনা, মিশারি আলাফাসি ও ফজরের আজান, বা নিজের রেকর্ড করা আজান</li><li>প্রতি ওয়াক্তে পূর্ণ আজান, শুধু তাকবির বা ছোট টোন</li><li>সেহরি, ফজরে ঘুম থেকে ওঠা ও তাহাজ্জুদের অ্যালার্ম</li><li>মসজিদের জামাতের সময় ও জামাতের সময় ফোন সাইলেন্ট</li></ul></article>
+        <article class="panel" id="f-check" data-i="1" data-hue="green" aria-roledescription="slide" aria-label="২ / ৮"><h3>আজান চেক</h3><p class="lead">শাওমি, স্যামসাং, ভিভো, অপো, রিয়েলমি, টেকনো, ইনফিনিক্সসহ যেকোনো ফোনে আজান বন্ধ করে দিতে পারে এমন সেটিং খুঁজে ঠিক করে দেয়।</p><ul class="points"><li>“নামাজ পড়েছেন?” নোটিফিকেশন, এক চাপে নামাজ ট্র্যাকারে চিহ্ন</li></ul></article>
+        <article class="panel" id="f-quran" data-i="2" data-hue="teal" aria-roledescription="slide" aria-label="৩ / ৮"><h3>১১৪টি সূরা, অর্থ ও তিলাওয়াতসহ</h3><p class="lead">আরবি, বাংলা উচ্চারণ ও অনুবাদ, উসমানী বা ইন্দোপাক লিপিতে, তাজবীদ রংসহ।</p><ul class="points"><li>শব্দে শব্দে অর্থ, তাফসির, খোঁজা ও বুকমার্ক</li><li>১২ জন ক্বারীর তিলাওয়াত: পড়ার সাথে প্রতিটি শব্দ হাইলাইট, স্ক্রিন বন্ধ থাকলেও শোনা যায়</li><li>খতমের লক্ষ্য: এক সপ্তাহ, এক মাস বা রমজানে</li><li>হিফজ: আয়াত লুকিয়ে মুখস্থ ও নিয়মিত রিভিউ</li></ul></article>
+        <article class="panel" id="f-hadith" data-i="3" data-hue="violet" aria-roledescription="slide" aria-label="৪ / ৮"><h3>৩৬,০০০-এর বেশি হাদিস, বাংলা অর্থসহ</h3><p class="lead">সহীহ বুখারী, সহীহ মুসলিম, আবু দাউদ, তিরমিযী, নাসাঈ, ইবনে মাজাহ ও মুওয়াত্তা মালিক। আরবি, বাংলা ও ইংরেজিতে, হাদিসের মান ও অধ্যায়সহ।</p><ul class="points"><li>চল্লিশ হাদিস (নববী) ও হাদিসে কুদসী</li><li>প্রতিদিনের একটি হাদিস</li></ul></article>
+        <article class="panel" id="f-azkar" data-i="4" data-hue="sky" aria-roledescription="slide" aria-label="৫ / ৮"><h3>সকাল সন্ধ্যার দোয়া ও যিকির</h3><p class="lead">গুনে গুনে পড়া ও প্রতিদিনের ধারাবাহিকতা। নামাজের পরের, ঘুমানোর আগে ও ঘুম থেকে উঠে পড়ার দোয়া।</p><ul class="points"><li>পূর্ণ হিসনুল মুসলিম দোয়ার বই ও কুরআনের দোয়া, সূত্র ও অডিওসহ</li><li>প্রতিদিনের আমল ও আজকের সুন্নত</li><li>তাসবিহ কাউন্টার, ফোনের ভলিউম বাটনেও গণনা</li></ul></article>
+        <article class="panel" id="f-salah" data-i="5" data-hue="green" aria-roledescription="slide" aria-label="৬ / ৮"><h3>ছবিসহ নামাজ শিক্ষা</h3><p class="lead">ধাপে ধাপে নামাজ, অজু, গোসল ও তায়াম্মুম, পুরুষ ও নারীর জন্য আলাদা।</p><ul class="points"><li>নামাজ ট্র্যাকার ও কাযা নামাজের হিসাব</li></ul></article>
+        <article class="panel" id="f-ramadan" data-i="6" data-hue="rose" aria-roledescription="slide" aria-label="৭ / ৮"><h3>রমজান ও যাকাত</h3><p class="lead">সেহরি ও ইফতারের সময়সূচী ও কাউন্টডাউন, রোজা ও তারাবীহ ট্র্যাকার, শেষ দশ রাত।</p><ul class="points"><li>কাযা রোজা ও সুন্নত রোজার তারিখ</li><li>যাকাত ক্যালকুলেটর: ভরি ও টাকায়, রূপা বা স্বর্ণের নিসাব, সাথে ফিতরা</li></ul></article>
+        <article class="panel" id="f-qibla" data-i="7" data-hue="sky" aria-roledescription="slide" aria-label="৮ / ৮"><h3>পাঁচ ধরনের কিবলা কম্পাস</h3><p class="lead">যেখানেই থাকুন, কিবলার দিক এক নজরে। কাছের মসজিদও খুঁজে দেয়, OpenStreetMap থেকে।</p></article>
+      </div></div>
+      <div class="feat-ctrl">
+        <button type="button" class="round" data-prev aria-label="আগের ফিচার"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="round" data-next aria-label="পরের ফিচার"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="pause" data-pause aria-pressed="false">থামান</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="more" id="more" aria-labelledby="more-title">
+  <div class="container more-head">
+    <div class="rv" data-scroll>
+      <h2 id="more-title">শিখুন, খুঁজুন, শুনুন</h2>
+      <p class="lead">নামাজ আর কুরআনের বাইরেও প্রতিদিনের জন্য আরও যা আছে</p>
+    </div>
+    <div class="more-ctrl">
+      <button type="button" class="round" data-rail-prev aria-label="আগের কার্ড"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" class="round" data-rail-next aria-label="পরের কার্ড"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+  <div class="rail" data-rail tabindex="0" aria-label="আরও ফিচার, পাশে সরিয়ে দেখুন" data-lenis-prevent-horizontal>
+    <ul class="rail-track">
+      <li class="rcard" style="--hue: var(--hue-teal)"><figure class="device rdev"><img class="scr" src="shots/qaida.webp" alt="নূরানী কায়দা" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>নূরানী কায়দা</h3><p>প্রতিটি হরফের উচ্চারণসহ, পাঠ ধরে ধরে</p></li>
+      <li class="rcard" style="--hue: var(--hue-gold)"><figure class="device rdev"><img class="scr" src="shots/hajj.webp" alt="হজ ও উমরাহ" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>হজ ও উমরাহ</h3><p>ধাপে ধাপে, তাওয়াফ ও সাঈর গণনাসহ</p></li>
+      <li class="rcard" style="--hue: var(--hue-violet)"><figure class="device rdev"><img class="scr" src="shots/prophets.webp" alt="নবীদের কাহিনি" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>নবীদের কাহিনি</h3><p>বর্ণনাসহ, শুনে শুনে পড়া যায়</p></li>
+      <li class="rcard" style="--hue: var(--hue-green)"><figure class="device rdev"><img class="scr" src="shots/food.webp" alt="হালাল খাবার গাইড" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>হালাল খাবার গাইড</h3><p>প্রায় ১,৯০০ খাবার ও সব ই-নম্বর, বারকোড ও উপাদান-লেবেল যাচাই</p></li>
+      <li class="rcard" style="--hue: var(--hue-sky)"><figure class="device rdev"><img class="scr" src="shots/mosques.webp" alt="কাছের মসজিদ" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>কাছের মসজিদ</h3><p>আপনার আশপাশের মসজিদ, OpenStreetMap থেকে</p></li>
+      <li class="rcard" style="--hue: var(--hue-rose)"><figure class="device rdev"><img class="scr" src="shots/media.webp" alt="মক্কা-মদিনা লাইভ" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>মক্কা-মদিনা লাইভ</h3><p>ইসলামিক বয়ান, সূরা তিলাওয়াত ও পডকাস্ট</p></li>
+      <li class="rcard" style="--hue: var(--hue-teal)"><figure class="device rdev"><img class="scr" src="shots/tilawat.webp" alt="সূরা তিলাওয়াত" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>সূরা তিলাওয়াত</h3><p>প্রিয় ক্বারীর কণ্ঠে পুরো সূরা শুনুন</p></li>
+      <li class="rcard" style="--hue: var(--hue-gold)"><figure class="device rdev"><img class="scr" src="shots/calendar.webp" alt="আরবি মাসের ক্যালেন্ডার" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>আরবি মাসের ক্যালেন্ডার</h3><p>বাংলাদেশের চাঁদ দেখা অনুযায়ী, সাথে বাংলা সনের তারিখ</p></li>
+      <li class="rcard" style="--hue: var(--hue-rose)"><figure class="device rdev"><img class="scr" src="shots/babynames.webp" alt="ইসলামিক নাম" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>ইসলামিক নাম</h3><p>অর্থসহ ৩,০০০-এর বেশি নাম, ছেলে ও মেয়েদের জন্য</p></li>
+      <li class="rcard" style="--hue: var(--hue-violet)"><figure class="device rdev"><img class="scr" src="shots/goal.webp" alt="খতমের লক্ষ্য" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>খতমের লক্ষ্য</h3><p>এক সপ্তাহ, এক মাস বা রমজানে, প্রতিদিনের পৃষ্ঠাসহ</p></li>
+      <li class="rcard" style="--hue: var(--hue-green)"><figure class="device rdev"><img class="scr" src="shots/amal.webp" alt="আমল ট্র্যাকার" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>আমল ট্র্যাকার</h3><p>প্রতিদিনের আমল ও আজকের সুন্নত</p></li>
+      <li class="rcard" style="--hue: var(--hue-sky)"><figure class="device rdev"><img class="scr" src="shots/widgets.webp" alt="ছয়টি উইজেট" loading="lazy"><img class="frame" src="devices/frame-front.webp" alt="" width="657" height="1410"></figure><h3>ছয়টি উইজেট</h3><p>হোম স্ক্রিনে পরবর্তী নামাজ ও মাসিক সময়সূচি</p></li>
+    </ul>
+  </div>
   <div class="container">
-    <h2 id="trio-title">হাদিস, দোয়া ও কিবলা</h2>
-    <div class="trio-grid">
-      <figure class="t-1"><img class="arch" src="screens/hadithhome.webp" alt="হাদিসের কিতাবের তালিকা" loading="lazy">
-        <figcaption><b>হাদিস</b>সহীহ বুখারী ও মুসলিমসহ সাতটি কিতাব, ৩৬,০০০-এর বেশি হাদিস</figcaption></figure>
-      <figure class="t-2"><img class="arch" src="screens/azkar.webp" alt="যিকির ও দোয়া: সকাল ও সন্ধ্যার যিকির" loading="lazy">
-        <figcaption><b>দোয়া ও যিকির</b>সকাল সন্ধ্যার যিকির ও পূর্ণ হিসনুল মুসলিম</figcaption></figure>
-      <figure class="t-3"><img class="arch" src="screens/qibla.webp" alt="কিবলা কম্পাস" loading="lazy">
-        <figcaption><b>কিবলা</b>পাঁচ ধরনের কিবলা কম্পাস</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="feature salah" aria-labelledby="salah-title">
-  <div class="container split">
-    <div class="feature-text">
-      <h2 id="salah-title">ছবিসহ নামাজ শিক্ষা</h2>
-      <p class="lead">ধাপে ধাপে নামাজ, অজু, গোসল ও তায়াম্মুম, পুরুষ ও নারীর জন্য আলাদা।</p>
-    </div>
-    <img class="arch solo" src="screens/salah.webp" alt="নামাজ শিক্ষা: কে শিখছেন, পুরুষ না নারী" loading="lazy">
+    <dl class="index rv" data-scroll><div><dt>আল্লাহর ৯৯ নাম</dt><dd>অর্থ ও ফ্ল্যাশকার্ড</dd></div><div><dt>ইসলামিক কুইজ</dt><dd>সাথে গুরুত্বপূর্ণ ইসলামিক দিনগুলো</dd></div><div><dt>ছবি হিসেবে শেয়ার</dt><dd>যেকোনো আয়াত, হাদিস বা দোয়া</dd></div><div><dt>নয়টি থিম</dt><dd>আর আজকের কার্ডের ষোলোটি স্টাইল</dd></div><div><dt>বাংলা ও ইংরেজি</dt><dd>পুরো অ্যাপ দুই ভাষায়, সাথে বাংলা সনের তারিখ</dd></div><div><dt>ব্যাকআপ</dt><dd>সব তথ্য একটি ফাইলে, নতুন ফোনে ফিরিয়ে আনুন</dd></div></dl>
   </div>
 </section>
 
 <section class="privacy" aria-labelledby="privacy-title">
   <div class="container">
-    <h2 id="privacy-title">আপনার তথ্য আপনার ফোনেই থাকে</h2>
+    <h2 id="privacy-title" class="rv" data-scroll>আপনার তথ্য আপনার ফোনেই থাকে</h2>
     <ul class="facts">
       <li>কোনো অ্যাকাউন্ট বা সাইন-ইন নেই</li>
       <li>নামাজের সময়, ট্র্যাকার, বুকমার্ক ও সেটিংস শুধু আপনার ফোনে সংরক্ষিত হয়</li>
-      <li>অ্যাপের বেশিরভাগ অংশ ইন্টারনেট ছাড়াই চলে</li>
+      <li>নামাজের সময়, কুরআন শরীফ, কিবলা ও ক্যালেন্ডার ইন্টারনেট ছাড়াই চলে</li>
     </ul>
     <p class="privacy-links"><a href="privacy.html#bn">পুরো গোপনীয়তা নীতি পড়ুন</a><a href="privacy.html" lang="en">Read the privacy policy</a></p>
   </div>
