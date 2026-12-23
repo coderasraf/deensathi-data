@@ -1,37 +1,125 @@
 <!doctype html>
-<html lang="en">
+<html lang="bn">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deen Sathi · দ্বীন সাথী</title>
 <meta name="description" content="Deen Sathi: prayer times with an azan on time, the Quran with audio and meaning, hadith, duas, Qibla and a salah guide, in Bangla and English.">
 <link rel="icon" href="icon.png">
-<style>
-  * { box-sizing: border-box; }
-  html, body { height: 100%; }
-  body { margin: 0; color: #fff; font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif;
-    background: linear-gradient(150deg, #FF8C5A 0%, #E84A78 50%, #6E3AD2 100%); display: grid; place-items: center; }
-  main { max-width: 640px; padding: 48px 26px; text-align: center; }
-  img { width: 112px; height: 112px; border-radius: 28px; box-shadow: 0 0 0 4px #fff, 0 18px 40px rgba(40,6,40,.35); }
-  h1 { margin: 26px 0 4px; font-size: 46px; line-height: 1.1; letter-spacing: -.5px; }
-  .bn { font-size: 24px; font-weight: 700; opacity: .95; }
-  p { margin: 18px 0 0; opacity: .95; }
-  .links { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-  .links a { color: #c2306a; background: #fff; text-decoration: none; font-weight: 600; padding: 11px 22px; border-radius: 99px; box-shadow: 0 10px 24px rgba(40,6,40,.22); }
-</style>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<main>
-  <img src="icon.png" alt="Deen Sathi icon">
-  <h1>Deen Sathi</h1>
-  <div class="bn">দ্বীন সাথী</div>
-  <p>Prayer times with an azan on time, the Quran with audio and meaning, hadith, duas, Qibla and an illustrated salah guide, in Bangla and English.</p>
-  <p lang="bn">সময়মতো আজান, অর্থসহ কুরআন, হাদীস, দোয়া, কিবলা ও ছবিসহ নামাজ শিক্ষা — বাংলা ও ইংরেজিতে।</p>
-  <div class="links">
-    <a href="privacy.html">Privacy policy</a>
-    <a href="privacy.html#bn">গোপনীয়তা নীতি</a>
-    <a href="mailto:coderashraf@gmail.com">Contact</a>
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="./"><img src="icon.png" alt=""><b lang="en">Deen Sathi</b><span>দ্বীন সাথী</span></a>
+    <ul>
+      <li><a href="privacy.html" lang="en">Privacy policy</a></li>
+      <li><a href="privacy.html#bn">গোপনীয়তা নীতি</a></li>
+      <li><a href="mailto:coderashraf@gmail.com" lang="en">Contact</a></li>
+    </ul>
   </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wall" aria-hidden="true">
+    <div class="col"><img src="screens/quranhome.webp" alt=""><img src="screens/azkar.webp" alt=""><img src="screens/calendar.webp" alt=""></div>
+    <div class="col"><img src="screens/qibla.webp" alt=""><img src="screens/hadithhome.webp" alt=""><img src="screens/duas.webp" alt=""></div>
+    <div class="col"><img src="screens/today.webp" alt=""><img src="screens/prophets.webp" alt=""><img src="screens/tilawat.webp" alt=""></div>
+    <div class="col"><img src="screens/ramadan.webp" alt=""><img src="screens/salahlearn.webp" alt=""><img src="screens/quran.webp" alt=""></div>
+    <div class="col"><img src="screens/hadith.webp" alt=""><img src="screens/zakat.webp" alt=""><img src="screens/mosques.webp" alt=""></div>
+  </div>
+  <div class="container">
+    <div class="hero-text">
+      <h1 id="hero-title">সময়মতো আজান, অর্থসহ কুরআন</h1>
+      <p class="lead" lang="en">Prayer times with an azan on time, the Quran with audio and meaning, hadith, duas, Qibla and an illustrated salah guide, in Bangla and English.</p>
+      <div class="actions">
+        <!-- Shown once the app is live on Google Play: remove "hidden". -->
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.coderashraf.deensathi" lang="en" hidden>Get it on Google Play</a>
+        <a class="btn btn-primary" href="#adhan">কী কী আছে দেখুন</a>
+        <a class="btn btn-quiet" href="privacy.html" lang="en">Privacy policy</a>
+      </div>
+    </div>
+    <figure class="hero-screen">
+      <img src="screens/today-makkah.webp" alt="Deen Sathi's Today screen: the next prayer, Asr, with a countdown over a picture of the Kaaba">
+    </figure>
+  </div>
+</section>
+
+<section class="feature" id="adhan" aria-labelledby="adhan-title">
+  <div class="container split">
+    <div class="feature-text">
+      <h2 id="adhan-title">ফোন ঘুমিয়ে থাকলেও ঠিক সময়ে আজান</h2>
+      <p class="lead">ফোন লক, ব্যাটারি সেভার বা সাইলেন্টে থাকলেও আজান বাজে। মক্কা, মদিনা, মিশারি আলাফাসি ও ফজরের আজান, প্রতি ওয়াক্তে পূর্ণ আজান, শুধু তাকবির বা ছোট টোন।</p>
+      <p class="note">আজান চেক আপনার ফোনের যে সেটিং আজান বন্ধ করে দিতে পারে, তা খুঁজে ঠিক করে দেয়।</p>
+    </div>
+    <div class="pair">
+      <img class="arch" src="screens/sound.webp" alt="আজান ও অ্যালার্ম: প্রতি ওয়াক্তের আজান চালু বা বন্ধ" loading="lazy">
+      <img class="arch back" src="screens/health.webp" alt="আজান চেক: নোটিফিকেশন, অ্যালার্ম, ব্যাটারি ও ভলিউম ঠিক আছে" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="feature quran" aria-labelledby="quran-title">
+  <div class="container split flip">
+    <div class="pair">
+      <img class="arch" src="screens/3-audiobook.webp" alt="কুরআন অডিও: পড়ার সাথে শব্দ হাইলাইট, তারপর বাংলা অর্থ" loading="lazy">
+      <img class="arch back" src="screens/quranhome.webp" alt="আল-কুরআন: সূরার তালিকা" loading="lazy">
+    </div>
+    <div class="feature-text">
+      <h2 id="quran-title">১১৪টি সূরা, অর্থ ও তিলাওয়াতসহ</h2>
+      <p class="lead">আরবি, বাংলা উচ্চারণ ও অনুবাদ, শব্দে শব্দে অর্থ ও তাফসির। ১২ জন ক্বারীর তিলাওয়াতে পড়ার সাথে প্রতিটি শব্দ হাইলাইট হয়, স্ক্রিন বন্ধ থাকলেও শোনা যায়।</p>
+    </div>
+  </div>
+</section>
+
+<section class="trio" aria-labelledby="trio-title">
+  <div class="container">
+    <h2 id="trio-title">হাদিস, দোয়া ও কিবলা</h2>
+    <div class="trio-grid">
+      <figure class="t-1"><img class="arch" src="screens/hadithhome.webp" alt="হাদিসের কিতাবের তালিকা" loading="lazy">
+        <figcaption><b>হাদিস</b>সহীহ বুখারী ও মুসলিমসহ সাতটি কিতাব, ৩৬,০০০-এর বেশি হাদিস</figcaption></figure>
+      <figure class="t-2"><img class="arch" src="screens/azkar.webp" alt="যিকির ও দোয়া: সকাল ও সন্ধ্যার যিকির" loading="lazy">
+        <figcaption><b>দোয়া ও যিকির</b>সকাল সন্ধ্যার যিকির ও পূর্ণ হিসনুল মুসলিম</figcaption></figure>
+      <figure class="t-3"><img class="arch" src="screens/qibla.webp" alt="কিবলা কম্পাস" loading="lazy">
+        <figcaption><b>কিবলা</b>পাঁচ ধরনের কিবলা কম্পাস</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="feature salah" aria-labelledby="salah-title">
+  <div class="container split">
+    <div class="feature-text">
+      <h2 id="salah-title">ছবিসহ নামাজ শিক্ষা</h2>
+      <p class="lead">ধাপে ধাপে নামাজ, অজু, গোসল ও তায়াম্মুম, পুরুষ ও নারীর জন্য আলাদা।</p>
+    </div>
+    <img class="arch solo" src="screens/salah.webp" alt="নামাজ শিক্ষা: কে শিখছেন, পুরুষ না নারী" loading="lazy">
+  </div>
+</section>
+
+<section class="privacy" aria-labelledby="privacy-title">
+  <div class="container">
+    <h2 id="privacy-title">আপনার তথ্য আপনার ফোনেই থাকে</h2>
+    <ul class="facts">
+      <li>কোনো অ্যাকাউন্ট বা সাইন-ইন নেই</li>
+      <li>নামাজের সময়, ট্র্যাকার, বুকমার্ক ও সেটিংস শুধু আপনার ফোনে সংরক্ষিত হয়</li>
+      <li>অ্যাপের বেশিরভাগ অংশ ইন্টারনেট ছাড়াই চলে</li>
+    </ul>
+    <p class="privacy-links"><a href="privacy.html#bn">পুরো গোপনীয়তা নীতি পড়ুন</a><a href="privacy.html" lang="en">Read the privacy policy</a></p>
+  </div>
+</section>
 </main>
+
+<footer class="footer">
+  <div class="container">
+    <a class="brand" href="./"><img src="icon.png" alt=""><b lang="en">Deen Sathi</b><span>দ্বীন সাথী</span></a>
+    <p class="foot-line">বাংলা ও ইংরেজিতে, অ্যান্ড্রয়েডের জন্য</p>
+    <ul class="foot-links">
+      <li><a href="privacy.html" lang="en">Privacy policy</a></li>
+      <li><a href="privacy.html#bn">গোপনীয়তা নীতি</a></li>
+      <li><a href="mailto:coderashraf@gmail.com">coderashraf@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>
 </body>
 </html>
